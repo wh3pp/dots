@@ -1,0 +1,48 @@
+#!/bin/sh
+
+pacman_deps="
+  nvim
+  brightnessctl
+  pipewire
+  pipewire-alsa
+  pipewire-pulse
+  zsh
+  noto-fonts-cjk
+  noto-fonts
+  noto-fonts-extra
+  ttf-firacode-nerd
+  ttf-nerd-fonts-symbols
+  nvim
+  vivid
+  eza
+  wl-clipboard
+  wlsunset
+  sheldon
+  npm
+  pnpm
+  rustup
+  python
+  slurp
+  grim
+  awww
+  ripgrep
+  fzf
+  polkit-gnome
+  mpv
+  zathura
+  zathura-cb
+  zathura-djvu
+  zathura-pdf-mupdf
+  zathura-ps
+  papirus-icon-theme
+"
+aur_deps="
+  wezterm-git
+  zsh-theme-powerlevel10k
+  lswt
+  kanagawa-gtk-theme-git
+"
+
+optional_deps="
+chafa
+"

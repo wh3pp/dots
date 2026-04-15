@@ -1,0 +1,25 @@
+return {
+  opts = {
+    ensure_installed = {
+      'c',
+      'cpp',
+      'rust',
+      'typst',
+      'markdown',
+      'css',
+      'html',
+      'lua',
+      'vim',
+      'vimdoc',
+      'svelte',
+      'javascript',
+      'typescript',
+      'python',
+      'svelte',
+      'java',
+      'kotlin',
+      'kdl',
+    },
+    highlight = { enable = true },
+  },
+}
